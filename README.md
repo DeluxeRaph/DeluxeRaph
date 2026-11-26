@@ -34,7 +34,7 @@
   </tr>
   <tr>
     <td><strong><a href="https://github.com/vx-lang/Vx">vx-lang/Vx</a></strong></td>
-    <td><img src="https://img.shields.io/badge/stars-266-f7b731?style=flat-square" alt="266 stars" /></td>
+    <td><img src="https://img.shields.io/badge/stars-267-f7b731?style=flat-square" alt="267 stars" /></td>
     <td><img src="https://img.shields.io/badge/merged%20PRs-3-2ea44f?style=flat-square" alt="3 merged PRs" /></td>
     <td><a href="https://github.com/vx-lang/Vx/pull/2316">Fix repeated index calls in tensor compound assignments</a></td>
   </tr>
