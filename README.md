@@ -10,13 +10,13 @@
   </tr>
   <tr>
     <td><strong><a href="https://github.com/Osmantic/ODS">Osmantic/ODS</a></strong></td>
-    <td><img src="https://img.shields.io/badge/stars-8%2C309-f7b731?style=flat-square" alt="8,309 stars" /></td>
+    <td><img src="https://img.shields.io/badge/stars-8%2C315-f7b731?style=flat-square" alt="8,315 stars" /></td>
     <td><img src="https://img.shields.io/badge/merged%20PRs-2-2ea44f?style=flat-square" alt="2 merged PRs" /></td>
     <td><a href="https://github.com/Osmantic/ODS/pull/1578">fix: align manifest schema validator with service manifests</a></td>
   </tr>
   <tr>
     <td><strong><a href="https://github.com/obi1kenobi/cargo-semver-checks">obi1kenobi/cargo-semver-checks</a></strong></td>
-    <td><img src="https://img.shields.io/badge/stars-1%2C714-f7b731?style=flat-square" alt="1,714 stars" /></td>
+    <td><img src="https://img.shields.io/badge/stars-1%2C716-f7b731?style=flat-square" alt="1,716 stars" /></td>
     <td><img src="https://img.shields.io/badge/merged%20PR-1-2ea44f?style=flat-square" alt="1 merged PR" /></td>
     <td><a href="https://github.com/obi1kenobi/cargo-semver-checks/pull/820">Added inherent_associated_const_now_doc_hidden</a></td>
   </tr>
@@ -28,13 +28,13 @@
   </tr>
   <tr>
     <td><strong><a href="https://github.com/vx-lang/Vx">vx-lang/Vx</a></strong></td>
-    <td><img src="https://img.shields.io/badge/stars-329-f7b731?style=flat-square" alt="329 stars" /></td>
+    <td><img src="https://img.shields.io/badge/stars-334-f7b731?style=flat-square" alt="334 stars" /></td>
     <td><img src="https://img.shields.io/badge/merged%20PRs-3-2ea44f?style=flat-square" alt="3 merged PRs" /></td>
     <td><a href="https://github.com/vx-lang/Vx/pull/2316">Fix repeated index calls in tensor compound assignments</a></td>
   </tr>
   <tr>
     <td><strong><a href="https://github.com/eth-protocol-fellows/protocol-studies">eth-protocol-fellows/protocol-studies</a></strong></td>
-    <td><img src="https://img.shields.io/badge/stars-279-f7b731?style=flat-square" alt="279 stars" /></td>
+    <td><img src="https://img.shields.io/badge/stars-280-f7b731?style=flat-square" alt="280 stars" /></td>
     <td><img src="https://img.shields.io/badge/merged%20PR-1-2ea44f?style=flat-square" alt="1 merged PR" /></td>
     <td><a href="https://github.com/eth-protocol-fellows/protocol-studies/pull/32">Keccak256 section in the wiki</a></td>
   </tr>
