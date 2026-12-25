@@ -10,7 +10,7 @@
   </tr>
   <tr>
     <td><strong><a href="https://github.com/Osmantic/ODS">Osmantic/ODS</a></strong></td>
-    <td><img src="https://img.shields.io/badge/stars-8%2C325-f7b731?style=flat-square" alt="8,325 stars" /></td>
+    <td><img src="https://img.shields.io/badge/stars-8%2C327-f7b731?style=flat-square" alt="8,327 stars" /></td>
     <td><img src="https://img.shields.io/badge/merged%20PRs-2-2ea44f?style=flat-square" alt="2 merged PRs" /></td>
     <td><a href="https://github.com/Osmantic/ODS/pull/1578">fix: align manifest schema validator with service manifests</a></td>
   </tr>
@@ -28,7 +28,7 @@
   </tr>
   <tr>
     <td><strong><a href="https://github.com/vx-lang/Vx">vx-lang/Vx</a></strong></td>
-    <td><img src="https://img.shields.io/badge/stars-340-f7b731?style=flat-square" alt="340 stars" /></td>
+    <td><img src="https://img.shields.io/badge/stars-342-f7b731?style=flat-square" alt="342 stars" /></td>
     <td><img src="https://img.shields.io/badge/merged%20PRs-3-2ea44f?style=flat-square" alt="3 merged PRs" /></td>
     <td><a href="https://github.com/vx-lang/Vx/pull/2316">Fix repeated index calls in tensor compound assignments</a></td>
   </tr>
